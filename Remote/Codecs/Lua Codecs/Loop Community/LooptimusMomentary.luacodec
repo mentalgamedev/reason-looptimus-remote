@@ -1,4 +1,4 @@
-version={1,0,0}
+version={2,0,0}
 
 function remote_supported_control_surfaces()
     local surfaces = {
@@ -9,7 +9,7 @@ function remote_supported_control_surfaces()
             in_ports={{description="Looptimus MIDI In"}},
             out_ports={{description="MIDI Out", optional=true}},
             has_keyboard=false,
-            setup_info_text="Select the Looptimus MIDI input. MIDI Out is optional. Looptimus notes are exposed as binary VALUE controls (127 on Note On, 0 on Note Off) so Reason passes both press and release states."
+            setup_info_text="Unsuffixed items are momentary triggers (127/0); [Standard] items are normal buttons (1/0). MIDI Learn may select Standard; manually choose the unsuffixed item for triggers."
         },
     }
     return surfaces

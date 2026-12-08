@@ -6,7 +6,7 @@ set "CODEC_DEST=%REMOTE%\Codecs\Lua Codecs\Loop Community"
 set "MAP_DEST=%REMOTE%\Maps\Loop Community"
 
 echo.
-echo Installing Looptimus Momentary Reason Remote codec v1.0.0...
+echo Installing Looptimus Momentary Reason Remote codec v2.0.0...
 echo.
 
 if not exist "%CODEC_DEST%" mkdir "%CODEC_DEST%"
@@ -29,7 +29,8 @@ echo.
 echo IMPORTANT:
 echo 1. Fully close Reason before installing/updating.
 echo 2. Restart Reason after installation.
-echo 3. Re-learn the Warp Remote Override for the test.
+echo 3. Keep your existing Looptimus Momentary surface and MIDI input.
+echo 4. Check existing mappings before editing them. Do not use two surfaces on the same port.
 echo.
 pause
 exit /b 0

@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.0.0 - 2026-12-08
+
+- Adds standard button variants for all 128 MIDI notes alongside the original momentary value items.
+- Preserves the original manufacturer, model, filenames, legacy item names and indices.
+- Sends both logical events for each physical note; MIDI Learn selected the standard variant in the hardware experiment.
+- Documents manual trigger selection and the observed legacy label discrepancy.
+- Includes a standalone mocked Remote API routing test.
+- Dual behavior verified on the experimental model in Reason 14; existing override persistence after the in-place upgrade remains to be verified.
+
 ## 1.0.0 - 2026-09-16
 
 First public release.
