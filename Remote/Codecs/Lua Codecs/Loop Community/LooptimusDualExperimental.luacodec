@@ -1,0 +1,13 @@
+version={0,1,0}
+
+function remote_supported_control_surfaces()
+    return {{
+        manufacturer="Loop Community",
+        model="Looptimus Dual Experimental",
+        source="LooptimusDualExperimental.lua",
+        in_ports={{description="Looptimus MIDI In"}},
+        out_ports={{description="MIDI Out", optional=true}},
+        has_keyboard=false,
+        setup_info_text="Experimental: unsuffixed items are momentary triggers; [Standard] items are normal buttons. Select the item manually in Remote Override. Use only one surface on this MIDI port."
+    }}
+end
